@@ -1,0 +1,51 @@
+/* ThemeChanger.module.css */
+
+.switch {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	cursor: pointer;
+}
+
+.sun {
+	color: var(--accent-foreground);
+}
+
+.moon {
+	color: var(--primary);
+}
+
+.track {
+	width: 44px;
+	height: 24px;
+	border-radius: 999px;
+	background-color: var(--muted);
+	border: 1px solid var(--border);
+	display: flex;
+	align-items: center;
+	padding: 0 4px;
+	transition: background-color 0.2s ease;
+}
+
+.switch[data-selected] .track {
+	background-color: var(--primary);
+	border-color: var(--primary);
+}
+
+.thumb {
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background-color: var(--background);
+	box-shadow: var(--shadow-sm);
+	transition: transform 0.2s ease;
+}
+
+.switch[data-selected] .thumb {
+	transform: translateX(20px);
+}
+
+.switch[data-focus-visible] .track {
+	outline: 2px solid var(--ring);
+	outline-offset: 2px;
+}
